@@ -1,14 +1,44 @@
 <header>
-@extends('layouts.app')
+    <!-- Met layouts.app gebruik ik dezelfde content op een andere pagina, en hier gebruik ik het dan wer-->
+@extends('layouts.app') 
 
 @section('content')
 </header>
 
 <body>
+<!-- Categorie kaartjes -->
+   <section class='w-full bg-white py-12'>
+    <div class='mx-auto max-w-6xl px-4'>
+
+        <div class='flex gap-10 overflow-x-auto'>
+            <!-- Components gebruikt zodat ik niet telkens hoeft te copy en pasten -->
+            <x-category-card
+                image='injectietechnieken.jpg'
+                title='injectietechnieken'/>
+            <x-category-card
+                image='vochtbestrijding3.jpg'
+                title='vastgoedonderhoud'/>
+            <x-category-card
+                image='coatingvloeren.jpg'
+                title='bouwmaterialen'/>
+            <x-category-card
+                image='onderhoudgietvloer.png'
+                title='gevelrenovatie'/>
+            <x-category-card
+                image='vloercoating3.jpg'
+                title='vloerafwerking'/>
+
+        </div>
+    </div>
+</section>
+
+    <!-- Video banner -->
   <section
-    class="relative bg-cover bg-center h-90 sm:h-115 md:h-140 lg:h-160"
+    class="relative bg-cover bg-center h-90 sm:h-115 md:h-140 lg:h-160 py-10"
     style="background-image: url('{{ asset('kornuytvloer.gif') }}')"
   >
+
+  <!-- Kaart boven op de foto-->
     <div
       class="
         absolute
@@ -35,40 +65,13 @@
                  px-5 py-3 sm:px-6 sm:py-3.5
                  rounded-full shadow-sm hover:brightness-95 transition"
         >
-          Bestel nu ->
+          Bestel nu →
         </a>
       </div>
     </div>
   </section>
 </body>
-
-   <section class='w-full bg-white py-12 pb-24'>
-    <div class='mx-auto max-w-7xl px-4'>
-
-        <h2 class='text-4xl font-extrabold text-gray-900 mb-10'>
-            Kies uw categorie
-        </h2>
-
-        <div class='div class="mt-10 grid grid-cols-2 gap-8 md:grid-cols-3 lg:grid-cols-5 mb-24'>
-            <x-category-card
-                image='injectietechnieken.jpg'
-                title='injectietechnieken'/>
-            <x-category-card
-                image='vochtbestrijding3.jpg'
-                title='vastgoedonderhoud'/>
-            <x-category-card
-                image='coatingvloeren.jpg'
-                title='bouwmaterialen'/>
-            <x-category-card
-                image='onderhoudgietvloer.png'
-                title='gevelrenovatie'/>
-            <x-category-card
-                image='vloercoating3.jpg'
-                title='vloerafwerking'/>
-
-        </div>
-    </div>
-</section>
+ 
 
 
 
@@ -87,7 +90,7 @@
 
 <section class="py-10">
     <div class='flex gap-6 overflow-x-auto px-6'>
-        <!-- product kaart -->
+        <!-- product kaart component, zelfde als categorie. -->
         <x-product-card />
         <x-product-card />
         <x-product-card />
@@ -99,9 +102,14 @@
     </div>
 </section>
 
+<!-- ook hier een component gebruikt zodat de homepage overzichtelijk blijft -->
 
 <section>
     <x-over-ons />
+</section>
+
+<section>
+    <x-over-ons-2/>
 </section>
 
 
