@@ -7,8 +7,15 @@
 
 <body>
 <!-- Categorie kaartjes -->
-   <section class='w-full bg-white py-12'>
-    <div class='mx-auto max-w-6xl px-4'>
+   <section class='w-full bg-white py-12'>    
+    
+    <p class='font-semibold '>
+        Bekijk hier onze categorieen!
+
+      </p>
+    <div class="flex justify-center gap-12">
+
+      
 
         <div class='flex gap-10 overflow-x-auto'>
             <!-- Components gebruikt zodat ik niet telkens hoeft te copy en pasten -->
@@ -110,6 +117,10 @@
 
 <section>
     <x-over-ons-2/>
+</section>
+
+<section>
+  <x-banned-footer/>
 </section>
 
 
