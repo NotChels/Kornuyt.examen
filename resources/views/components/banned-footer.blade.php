@@ -13,7 +13,7 @@ style="background-image: url('{{ asset('home3.jpg') }}')"
             Gespecialiseerde aannemer voor B2B
         </p>
 
-        <button class="mt-6 bg-red-600 text-white px-6 py-3 rounded-full">
+        <button class="mt-6 bg-red-600 text-white px-6 py-3 rounded-full hover:brightness-95 transition">
             Bestel nu →
         </button>
 

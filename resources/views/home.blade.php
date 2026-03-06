@@ -9,10 +9,9 @@
 <!-- Categorie kaartjes -->
    <section class='w-full bg-white py-12'>    
     
-    <p class='font-semibold '>
-        Bekijk hier onze categorieen!
-
-      </p>
+    <h2 class="mb-10 text-center text-3xl font-semibold text-black">
+            Bekijk hier onze categorieën!
+        </h2>
     <div class="flex justify-center gap-12">
 
       
@@ -121,6 +120,11 @@
 
 <section>
   <x-banned-footer/>
+</section>
+
+
+<section>
+  <x-footer/>
 </section>
 
 
