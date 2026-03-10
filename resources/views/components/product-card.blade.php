@@ -1,4 +1,4 @@
-<div class="bg-white rounded-2xl shadow p-4 w-48 shrink-0">
+<div class="bg-white rounded-5xl shadow p-4 w-48 shrink-0">
 
     <img src="{{ asset('injectietechnieken.jpg') }}"
          class="w-full h-32 object-cover rounded-2xl mb-4" />

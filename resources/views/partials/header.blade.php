@@ -14,15 +14,18 @@
             </a>
 
             <!-- Desktop nav -->
-            <nav class="hidden md:flex col-span-6 md:col-span-4 justify-center gap-6">
+            <nav class="hidden md:flex md:col-span-5 items-center justify-center gap-5">
                 <a href="/home" class="hover:text-gray-300 font-medium">Home</a>
                 <a href="/products" class="hover:text-gray-300 font-medium">Products</a>
-                <a href="/categorieen" class="hover:text-gray-300 font-medium">Categorieën</a>
+                <a href="/categorieen" class="hover:text-gray-300 font-medium">Diensten</a>
+                <a href='/referenties' class='hover:text-gray-300 font-medium'>Referenties</a>
                 <a href="/contact" class="hover:text-gray-300 font-medium">Contact</a>
-            </nav>
+                <a href='/nieuws' class='hover:text-gray-300 font-medium'>Nieuws</a>
+            
+                </nav>
 
             <!-- Desktop search (pas vanaf lg, anders wordt het te krap) -->
-            <form action="/search" method="GET" class="hidden lg:block col-span-4">
+            <form action="/search" method="GET" class="hidden lg:block lg:col-span-3">
                 <div class="relative">
                     <input
                         type="text"
@@ -39,8 +42,8 @@
             </form>
 
             <!-- Right actions -->
-            <div class="col-span-6 md:col-span-6 lg:col-span-2 flex items-center justify-end gap-4">
-                <span class="hidden md:inline whitespace-nowrap">0492-534596</span>
+            <div class="col-span-6 md:col-span-5 lg:col-span-2 flex items-center justify-end gap-4">
+                <a href='/telefoonnummer'class="hidden md:inline whitespace-nowrap">0492-534596</a>
 
                 <button type="button" class="hidden md:inline-flex w-10 h-10 rounded-full border border-white/40 items-center justify-center hover:bg-white/10">
                     <x-bi-cart class="w-5 h-5 text-white" />
@@ -64,7 +67,9 @@
         <div x-show="open" x-transition class="md:hidden mt-4 space-y-3">
             <a href="/home" class="block font-medium hover:text-gray-300">Home</a>
             <a href="/products" class="block font-medium hover:text-gray-300">Products</a>
-            <a href="/categorieen" class="block font-medium hover:text-gray-300">Categorieën</a>
+            <a href="/diensten" class="block font-medium hover:text-gray-300">Diensten</a>
+            <a href="/referenties" class="block font-medium hover:text-gray-300">Referenties</a>
+            <a href="/nieuws" class="block font-medium hover:text-gray-300">Nieuws</a>
             <a href="/contact" class="block font-medium hover:text-gray-300">Contact</a>
 
             <!-- Mobile search -->

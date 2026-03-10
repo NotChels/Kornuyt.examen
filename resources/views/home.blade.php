@@ -7,16 +7,15 @@
 
 <body>
 <!-- Categorie kaartjes -->
-   <section class='w-full bg-white py-12'>    
+   <section class='w-full bg-white py-4'>
+    <div class="mx-auto max-w-5xl">
     
-    <h2 class="mb-10 text-center text-3xl font-semibold text-black">
-            Bekijk hier onze categorieën!
-        </h2>
+    
     <div class="flex justify-center gap-12">
 
       
 
-        <div class='flex gap-10 overflow-x-auto'>
+        <div class='flex gap-18 overflow-x-auto px-12'>
             <!-- Components gebruikt zodat ik niet telkens hoeft te copy en pasten -->
             <x-category-card
                 image='injectietechnieken.jpg'
@@ -35,6 +34,7 @@
                 title='vloerafwerking'/>
 
         </div>
+      </div>
     </div>
 </section>
 
