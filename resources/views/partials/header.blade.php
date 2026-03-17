@@ -1,7 +1,7 @@
 <header
     x-data="{ open: false }"
     x-init="window.addEventListener('resize', () => { if (window.innerWidth >= 768) open = false })"
-    class="sticky top-0 z-50 bg-black text-white"
+    class="sticky top-0 z-50 w-full bg-black text-white shadow-md"
 >
     <div class="mx-auto max-w-7xl px-4 py-4">
 
@@ -52,6 +52,7 @@
                 <!-- Hamburger (mobile) -->
                 <button
                     type="button"
+                    {{-- Alpine interactie. --}}
                     @click="open = !open"
                     class="md:hidden inline-flex items-center justify-center p-2 rounded-md hover:bg-white/10"
                 >

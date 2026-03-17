@@ -1,4 +1,4 @@
-<div class='w-full bg-white py-16'>
+<div class='w-full bg-gray-100 py-16'>
     <div class='mx-auto max-w-6xl px-4'>
 
         <div class='grid grid-cols-1 md:grid-cols-2 gap-12 items-center'>

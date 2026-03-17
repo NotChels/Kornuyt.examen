@@ -3,7 +3,7 @@ class="relative bg-cover bg-center h-125"
 style="background-image: url('{{ asset('home3.jpg') }}')"
 >
 
-    <div class="absolute left-10 top-1/2 -translate-y-1/2 bg-white rounded-3xl p-8 w-125 shadow-xl">
+    <div class="absolute left-10 top-1/2 -translate-y-1/2 bg-white rounded-2xl p-8 w-125 shadow-xl">
 
         <h1 class="text-4xl font-bold">
             Bouwen of verbouwen?

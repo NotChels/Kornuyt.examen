@@ -4,6 +4,7 @@
 
     <div class="relative overflow-hidden rounded-full bg-gray-200 shadow-sm transition-transform duration-200 group-hover:scale-105 w-24 h-24">
         
+        <!-- categorie afbeelding-->
         <img src="{{ asset($image) }}" 
              alt="{{ $title }}" 
              class="h-full w-full object-cover">

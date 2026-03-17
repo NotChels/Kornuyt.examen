@@ -1,3 +1,6 @@
+
+<!-- Product kaart + styling -->
+
 <div class="bg-white rounded-5xl shadow p-4 w-48 shrink-0">
 
     <img src="{{ asset('injectietechnieken.jpg') }}"

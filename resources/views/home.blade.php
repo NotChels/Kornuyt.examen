@@ -1,10 +1,8 @@
-<header>
-    <!-- Met layouts.app gebruik ik dezelfde content op een andere pagina, en hier gebruik ik het dan wer-->
+<!-- Met layouts.app gebruik ik dezelfde content op een andere pagina, en hier gebruik ik het dan wer-->
 @extends('layouts.app') 
 
 @section('content')
-</header>
-
+ 
 <body>
 <!-- Categorie kaartjes -->
    <section class='w-full bg-white py-4'>
@@ -19,19 +17,19 @@
             <!-- Components gebruikt zodat ik niet telkens hoeft te copy en pasten -->
             <x-category-card
                 image='injectietechnieken.jpg'
-                title='injectietechnieken'/>
+                title='Injectie Technieken'/>
             <x-category-card
                 image='vochtbestrijding3.jpg'
-                title='vastgoedonderhoud'/>
+                title='Vastgoed Onderhoud'/>
             <x-category-card
                 image='coatingvloeren.jpg'
-                title='bouwmaterialen'/>
+                title='Bouwmaterialen'/>
             <x-category-card
                 image='onderhoudgietvloer.png'
-                title='gevelrenovatie'/>
+                title='Gevel Renovatie'/>
             <x-category-card
                 image='vloercoating3.jpg'
-                title='vloerafwerking'/>
+                title='Vloerafwerking'/>
 
         </div>
       </div>
@@ -81,18 +79,18 @@
 
 
 
-<section class='bg-gray-100 py-10'>
-    <div class='flex gap-6 overflow-x-auto py-12 px-6 '> 
-        
-        <!-- promo kaart -->
-    <div class="relative w-28 shrink-0 rounded-3xl overflow-hidden shadow-md">
-    <img src="{{ asset('vastgoedonderhoud2.jpg') }}"
-         class="h-full w-full object-cover">
+  <section class='bg-gray-100 py-10'>
+      <div class='flex gap-6 overflow-x-auto py-12 px-6 '> 
+          
+          <!-- promo kaart -->
+      <div class="relative w-28 shrink-0 rounded-3xl overflow-hidden shadow-md">
+      <img src="{{ asset('vastgoedonderhoud2.jpg') }}"
+          class="h-full w-full object-cover">
 
-    <div class="absolute bottom-4 left-4 text-white text-sm font-semibold shadow-md">
-        Bekijk ons assortiment →
-    </div>
-</div>
+      <div class="absolute bottom-4 left-4 text-white text-sm font-semibold shadow-md">
+          Bekijk ons assortiment →
+      </div>
+  </div>
 
 <section class="py-10">
     <div class='flex gap-6 overflow-x-auto px-6'>

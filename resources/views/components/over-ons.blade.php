@@ -1,9 +1,9 @@
 <section class='w-full bg-white py-10'>
    <div class='mx-auto max-w-3xl px-4'>
     <!-- titel -->
-    <h2 class='text-center text-xl font-semibold mb-6'>
+    <h1 class='text-center text-xl font-semibold mb-6'>
         Over ons
-    </h2>
+    </h1>
 <!-- afbeelding + kaart -->
     <div class='relative'>
         <div class='overflow-hidden rounded-3xl'>
