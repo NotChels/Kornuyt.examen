@@ -3,6 +3,8 @@
 
 @section('content')
  
+<x-usp-bar/>
+
 <body>
 <!-- Categorie kaartjes -->
    <section class='w-full bg-white py-4'>
@@ -36,11 +38,16 @@
     </div>
 </section>
 
-    <!-- Video banner -->
-  <section
-    class="relative bg-cover bg-center h-90 sm:h-115 md:h-140 lg:h-160 py-10"
-    style="background-image: url('{{ asset('kornuytvloer.gif') }}')"
-  >
+   
+
+   <section class="relative h-90 sm:h-115 md:h-140 lg:h-160 overflow-hidden">
+
+    <!-- VIDEO BACKGROUND -->
+    <video autoplay muted loop playsinline
+        class="absolute inset-0 w-full h-full object-cover">
+        <source src="{{ asset('video.mp4') }}" type="video/mp4">
+    </video>
+
 
   <!-- Kaart boven op de foto-->
     <div
@@ -49,12 +56,13 @@
         left-4 right-4 sm:left-8 sm:right-auto
         top-1/2 -translate-y-1/2
         bg-white shadow-lg
-        rounded-2xl sm:rounded-3xl
+        rounded-2xl sm:rounded-1xl
         p-5 sm:p-7 md:p-10
         w-full sm:w-130 md:w-160
       "
     >
       <div class="flex flex-col items-start justify-center">
+
         <h1 class="font-bold leading-tight text-2xl sm:text-3xl md:text-4xl lg:text-5xl">
           Bouwen of verbouwen? Bij Kornuyt kunt u daarop vertrouwen.
         </h1>
@@ -62,14 +70,25 @@
         <p class="mt-4 font-light text-base sm:text-lg md:text-2xl">
           Gespecialiseerde aannemer voor B2B
         </p>
+
+        <div class='mt-6 flex flex-wrap gap-4 '>
         <a
           href="#"
-          class="mt-6 inline-flex items-center gap-2 bg-red-600 text-white font-medium
+          class="inline-flex items-center gap-2 bg-red-600 text-white font-medium
                  text-sm sm:text-base
                  px-5 py-3 sm:px-6 sm:py-3.5
                  rounded-full shadow-sm hover:brightness-95 transition"
         >
           Bestel nu →
+        </a>
+        <a
+          href="#"
+          class="inline-flex items-center gap-2 bg-red-600 text-white font-medium
+                 text-sm sm:text-base
+                 px-5 py-3 sm:px-6 sm:py-3.5
+                 rounded-full shadow-sm hover:brightness-95 transition"
+        >
+          Diensten
         </a>
       </div>
     </div>
@@ -78,29 +97,37 @@
  
 
 
-
-  <section class='bg-gray-100 py-10'>
-      <div class='flex gap-6 overflow-x-auto py-12 px-6 '> 
-          
-          <!-- promo kaart -->
-      <div class="relative w-28 shrink-0 rounded-3xl overflow-hidden shadow-md">
-      <img src="{{ asset('vastgoedonderhoud2.jpg') }}"
-          class="h-full w-full object-cover">
-
-      <div class="absolute bottom-4 left-4 text-white text-sm font-semibold shadow-md">
-          Bekijk ons assortiment →
-      </div>
-  </div>
-
-<section class="py-10">
-    <div class='flex gap-6 overflow-x-auto px-6'>
+<section class="py-10 bg-gray-1004">
+    <div class='flex gap-6 overflow-x-auto px-6  '>
         <!-- product kaart component, zelfde als categorie. -->
-        <x-product-card />
-        <x-product-card />
-        <x-product-card />
-        <x-product-card />
-        <x-product-card />
-        <x-product-card /> 
+        <x-product-card 
+        image='Sika Master Emaco T 907.png'
+        title='Sika Master Emaco T 907'
+        price='0,85'/>
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/>
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/>
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/>
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/>
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/> 
+        <x-product-card 
+        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
+        title='Sika Master Emaco T 907'
+        price='0,85'/> 
         
         </div>
     </div>

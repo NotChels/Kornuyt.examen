@@ -1,5 +1,5 @@
 <header
-    x-data="{ open: false }"
+    x-data="{ open: false, cartOpen: false }"
     x-init="window.addEventListener('resize', () => { if (window.innerWidth >= 768) open = false })"
     class="sticky top-0 z-50 w-full bg-black text-white shadow-md"
 >
@@ -43,26 +43,49 @@
 
             <!-- Right actions -->
             <div class="col-span-6 md:col-span-5 lg:col-span-2 flex items-center justify-end gap-4">
-                <a href='/telefoonnummer'class="hidden md:inline whitespace-nowrap">0492-534596</a>
+    <a href='/telefoonnummer' class="hidden md:inline whitespace-nowrap">0492-534596</a>
 
-                <button type="button" class="hidden md:inline-flex w-10 h-10 rounded-full border border-white/40 items-center justify-center hover:bg-white/10">
-                    <x-bi-cart class="w-5 h-5 text-white" />
-                </button>
+    <div class="relative hidden md:block">
+        <button
+            type="button"
+            @click="cartOpen = !cartOpen"
+            class="inline-flex w-10 h-10 rounded-full border border-white/40 items-center justify-center hover:bg-white/10"
+        >
+            <x-bi-cart class="w-5 h-5 text-white" />
+        </button>
 
-                <!-- Hamburger (mobile) -->
-                <button
-                    type="button"
-                    {{-- Alpine interactie. --}}
-                    @click="open = !open"
-                    class="md:hidden inline-flex items-center justify-center p-2 rounded-md hover:bg-white/10"
-                >
-                    <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
-                    </svg>
-                </button>
-            </div>
+        <div
+            x-show="cartOpen"
+            @click.outside="cartOpen = false"
+            x-transition
+            class="absolute right-0 top-12 w-80 rounded-2xl bg-white text-black shadow-2xl p-4 z-50"
+        >
+            <h3 class="text-lg font-semibold">Winkelmandje</h3>
 
+            <p class="mt-2 text-sm text-gray-600">
+                Er zitten momenteel nog geen producten in je winkelmandje.
+            </p>
+
+            <a
+                href="/cart"
+                class="mt-4 block text-center rounded-full bg-red-600 px-4 py-2 text-white font-medium hover:brightness-110"
+            >
+                Bekijk winkelmandje
+            </a>
         </div>
+    </div>
+
+    <!-- Hamburger (mobile) -->
+    <button
+        type="button"
+        @click="open = !open"
+        class="md:hidden inline-flex items-center justify-center p-2 rounded-md hover:bg-white/10"
+    >
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+    </button>
+</div>
 
         <!-- Mobile dropdown menu -->
         <div x-show="open" x-transition class="md:hidden mt-4 space-y-3">
@@ -91,6 +114,8 @@
                 </div>
             </form>
         </div>
+
+        
 
     </div>
 </header>
