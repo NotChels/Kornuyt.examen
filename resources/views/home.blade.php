@@ -105,29 +105,29 @@
         title='Sika Master Emaco T 907'
         price='0,85'/>
         <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
+        image='Sikaflex AT Connection (3).png'
+        title='Sikaflex AT Connection'
+        price='13,30'/>
+        <x-product-card 
+        image='Sika Master Emaco.jpeg'
+        title='Sika Master Emaco N 5100'
+        price='50,00'/>
+        <x-product-card 
+        image='Sika MasterEmaco P 5000AP.jpeg'
+        title='Sika Master Emaco P 5000 AP'
+        price='49,00'/>
+        <x-product-card 
+        image='SikaMasterEmaco N 340RS.jpeg'
+        title='Sika Master Emaco N 340RS'
         price='0,85'/>
         <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
-        price='0,85'/>
+        image='Sika Master Emaco N 5200.jpeg'
+        title='Sika Master Emaco N 5200'
+        price='2,20'/> 
         <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
-        price='0,85'/>
-        <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
-        price='0,85'/>
-        <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
-        price='0,85'/> 
-        <x-product-card 
-        image='C:\Users\peter\OneDrive - ROC Ter AA\Stage Examen\Kornut.examen\public\gpgo8pt1uHze1uL91qgSOKY5qubcGAUyIBkbARqr.jpeg'
-        title='Sika Master Emaco T 907'
-        price='0,85'/> 
+        image='SikaMasterEmaco S 480.png'
+        title='Sika Master Emaco S 480'
+        price='1,30'/> 
         
         </div>
     </div>
